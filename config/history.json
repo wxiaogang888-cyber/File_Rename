@@ -1,0 +1,32 @@
+[
+  {
+    "time": "2026-06-27 22:46",
+    "function": "聊天时间排序",
+    "input_path": "D:\\Python\\XYJSB -百度网盘文件管理重构版\\data\\files\\民间借贷王不还\\原始证据\\处理结果\\聊天记录\\处理结果",
+    "result_path": "D:\\Python\\XYJSB -百度网盘文件管理重构版\\data\\files\\民间借贷王不还\\原始证据\\处理结果\\聊天记录\\处理结果"
+  },
+  {
+    "time": "2026-06-27 22:10",
+    "function": "聊天时间排序",
+    "input_path": "D:\\Python\\XYJSB -百度网盘文件管理重构版\\data\\files\\民间借贷王不还\\原始证据\\处理结果\\聊天记录\\处理结果",
+    "result_path": "D:\\Python\\XYJSB -百度网盘文件管理重构版\\data\\files\\民间借贷王不还\\原始证据\\处理结果\\聊天记录\\处理结果"
+  },
+  {
+    "time": "2026-06-27 21:12",
+    "function": "证据整理",
+    "input_path": "D:\\Python\\XYJSB -百度网盘文件管理重构版\\data\\files\\民间借贷王不还\\原始证据\\处理结果",
+    "result_path": "D:\\Python\\XYJSB -百度网盘文件管理重构版\\data\\files\\民间借贷王不还\\原始证据\\处理结果"
+  },
+  {
+    "time": "2026-06-27 20:33",
+    "function": "证据整理",
+    "input_path": "D:\\Python\\XYJSB -百度网盘文件管理重构版\\data\\files\\测试图\\处理结果",
+    "result_path": "D:\\Python\\XYJSB -百度网盘文件管理重构版\\data\\files\\测试图\\处理结果"
+  },
+  {
+    "time": "2026-06-27 15:48",
+    "function": "证据整理",
+    "input_path": "C:/Users/WG/Desktop/民间借贷王不还/原始证据",
+    "result_path": "D:\\Python\\XYJSB\\workspace\\task_d7062da0\\处理结果"
+  }
+]
